@@ -2,18 +2,98 @@
   "schemaVersion": 1,
   "meta": {
     "kind": "activity",
-    "updatedAt": "2026-11-27T11:32:04.588670+00:00",
-    "count": 79,
-    "retiredThisRun": 0,
+    "updatedAt": "2026-11-29T11:04:04.396195+00:00",
+    "count": 80,
+    "retiredThisRun": 1,
     "revivedThisRun": 0,
-    "retiredTotal": 79,
+    "retiredTotal": 80,
     "revivedTotal": 0,
-    "retainedOnFailure": 3,
+    "retainedOnFailure": 2,
     "carriedMissing": 0,
     "needsReview": 0,
     "policy": "expired-immediate; missing-two-hits-plus-30-days; failed-source-no-miss; source-reappearance-auto-revive"
   },
   "archive": [
+    {
+      "id": "auto-thu-2026100026",
+      "title": "仁工智慧與關懷民主",
+      "date": "2026-11-30",
+      "time": "",
+      "scope": "東海校內",
+      "type": "法律／學術",
+      "kind": "event",
+      "url": "https://tevent.thu.edu.tw/tEvent_front/tEvent.php?type=0&page=5&conference_code=2026100026",
+      "keywords": "仁工智慧與關懷民主 東海大學 教學發展中心 教師專業成長活動 教職員，費用：0；學生，費用：0 法律／學術 校內",
+      "direct": true,
+      "team": false,
+      "available": true,
+      "source": "東海大學活動報名系統",
+      "statusText": "東海大學官方活動；承辦 教學發展中心；活動日 2026-11-30；截止 2026-11-27",
+      "government": false,
+      "deadline": "2026-11-27",
+      "eventEndDate": "2026-11-30",
+      "location": "茂榜廳",
+      "organizer": "教學發展中心",
+      "audience": "教職員，費用：0；學生，費用：0",
+      "autofetch": {
+        "engine": "V96.6.11.1.1",
+        "sourceId": "thu_official",
+        "conferenceCode": "2026100026",
+        "fetchedAt": "2026-10-14T06:12:32.358672+00:00"
+      },
+      "fitScore": 39,
+      "fitTier": "探索",
+      "fitReasons": [
+        "同心圓第1圈：東海校內+8",
+        "法律／轉學考+10",
+        "直接連結法律學習目標+15",
+        "有明確截止日+4",
+        "有明確地點+2"
+      ],
+      "goalMatches": [
+        "法律／轉學考"
+      ],
+      "circleLevel": 1,
+      "circleLabel": "東海校內",
+      "radarEligible": true,
+      "hardFilterReason": "",
+      "eligibilityReason": "",
+      "semanticDuplicateOf": "",
+      "firstSeen": "2026-10-12T07:28:06.885824+00:00",
+      "lastSeen": "2026-10-14T06:14:10.797433+00:00",
+      "missCount": 13,
+      "needsReview": true,
+      "sourceId": "thu_official",
+      "sourceCategories": [
+        "legal_academic",
+        "lecture",
+        "career_internship",
+        "competition"
+      ],
+      "sourceTrust": "official",
+      "sourcePriority": 1,
+      "sourceProfileMatch": {
+        "country": "TW",
+        "cities": [
+          "臺中市",
+          "台中市",
+          "Taichung"
+        ],
+        "schoolNames": [
+          "東海大學",
+          "Tunghai University"
+        ]
+      },
+      "country": "TW",
+      "city": "臺中市",
+      "schoolName": "東海大學",
+      "category": "legal_academic",
+      "archiveKind": "activity",
+      "retiredAt": "2026-11-29T11:04:04.395642+00:00",
+      "retireCode": "expired",
+      "retireReason": "截止日已過",
+      "lastActiveAt": "2026-10-14T06:14:10.797433+00:00"
+    },
     {
       "id": "auto-thu-2026100051",
       "title": "2026年企業參訪-新竹迪思科高科技股份有限公司(日商公司)",
