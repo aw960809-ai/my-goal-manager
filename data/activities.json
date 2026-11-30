@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updatedAt": "2026-11-29T11:04:04.396195+00:00",
+    "updatedAt": "2026-11-30T10:00:58.901044+00:00",
     "sources": 8,
-    "events": 10,
-    "ok": 2,
+    "events": 11,
+    "ok": 3,
     "failed": 1,
     "errors": [
       "tevent.thu.edu.tw: curl: (28) Connection timed out after 14002 milliseconds\ncurl: (28) Connection timed out after 14002 milliseconds"
@@ -16,10 +16,10 @@
     "failedSources": 1,
     "rejectedItems": 0,
     "fetchFailedItems": 1,
-    "skippedPast": 81,
+    "skippedPast": 79,
     "fitFiltered": 17,
     "semanticDuplicates": 0,
-    "retiredThisRun": 1,
+    "retiredThisRun": 0,
     "revivedThisRun": 0,
     "archiveCount": 80,
     "retainedOnFailure": 2,
@@ -30,7 +30,7 @@
     "nationwideOfficialHealthy": true,
     "nationwideOfficialEvents": 0,
     "nationwideOfficialEligible": 0,
-    "nationwideOfficialDiscovered": 100,
+    "nationwideOfficialDiscovered": 99,
     "sourceFailures": [
       {
         "sourceId": "thu_official",
@@ -46,12 +46,12 @@
     "preferenceExcludedThisRun": 0,
     "nationalExpansionSources": 2,
     "nationalExpansionHealthy": 2,
-    "nationalExpansionDiscovered": 118,
+    "nationalExpansionDiscovered": 121,
     "nationalExpansionFreshEligible": 0,
     "nationalExpansionActive": 0,
     "nationalExpansionOnsiteFinal": 0,
     "nationalExpansionReviewReasons": {
-      "topic_mismatch": 110,
+      "topic_mismatch": 113,
       "listing_deadline_closed": 4,
       "deadline_not_verified": 4
     },
@@ -95,22 +95,22 @@
         }
       },
       "yda_national_news": {
-        "discovered": 66,
+        "discovered": 69,
         "detailVerified": 3,
         "accepted": 0,
         "reasons": {
-          "topic_mismatch": 63,
+          "topic_mismatch": 66,
           "deadline_not_verified": 3
         },
         "samples": {
           "topic_mismatch": [
             {
-              "title": "116年「青聚點」地方創生人才培育獎勵計畫開跑",
-              "url": "https://www.yda.gov.tw/docDetail.aspx?docid=69776&pid=53&uid=60"
+              "title": "116年青年百億海外圓夢基金計畫行政作業委辦案",
+              "url": "https://www.yda.gov.tw/docDetail.aspx?docid=69782&pid=53&uid=60"
             },
             {
-              "title": "「116年大專校院學生會輔導與推動計畫」勞務採購案",
-              "url": "https://www.yda.gov.tw/docDetail.aspx?docid=69774&pid=53&uid=60"
+              "title": "116年度「好政青年培力計畫」將自116年1月1日起受理申請，歡迎全國各高級中等學校踴躍提案申請。",
+              "url": "https://www.yda.gov.tw/docDetail.aspx?docid=69781&pid=53&uid=60"
             }
           ],
           "deadline_not_verified": [
@@ -139,7 +139,7 @@
       "deadline_expired": 1
     },
     "nationwideOfficialReviewReasons": {
-      "topic_mismatch": 98,
+      "topic_mismatch": 97,
       "date_eligibility_or_link_unverified": 2
     }
   },
@@ -403,6 +403,73 @@
       "category": "legal_academic"
     },
     {
+      "id": "auto-yda-123",
+      "title": "116 年青聚點「地方創生人才培育獎勵計畫」徵件線上說明會",
+      "date": "2026-12-10",
+      "time": "14:00–15:30",
+      "scope": "線上／海外",
+      "type": "職涯／實習",
+      "kind": "event",
+      "url": "https://www.yda.gov.tw/eventDoc.aspx?uid=101&pid=56&eid=123",
+      "keywords": "116 年青聚點「地方創生人才培育獎勵計畫」徵件線上說明會 青年 教育部 青年發展署 職涯／實習 線上／海外",
+      "direct": true,
+      "team": false,
+      "available": true,
+      "source": "教育部青年發展署",
+      "statusText": "教育部青年發展署官方活動；活動日 2026-12-10–2026-12-15；截止 2026-12-28",
+      "government": true,
+      "deadline": "2026-12-28",
+      "eventEndDate": "2026-12-15",
+      "location": "",
+      "autofetch": {
+        "engine": "V96.6.11.1.1",
+        "sourceId": "yda_official",
+        "eid": "123",
+        "fetchedAt": "2026-11-30T10:00:12.916751+00:00"
+      },
+      "fitScore": 52,
+      "fitTier": "中適配",
+      "fitReasons": [
+        "同心圓第3圈：全國+2",
+        "語言／國際／海外+10",
+        "青少年／營隊／教學+8",
+        "職涯／實習+20",
+        "具體職涯體驗，可轉化為行動+8",
+        "有明確截止日+4"
+      ],
+      "goalMatches": [
+        "語言／國際／海外",
+        "青少年／營隊／教學",
+        "職涯／實習"
+      ],
+      "circleLevel": 3,
+      "circleLabel": "全國",
+      "radarEligible": true,
+      "hardFilterReason": "",
+      "eligibilityReason": "",
+      "semanticDuplicateOf": "",
+      "firstSeen": "2026-11-30T10:00:58.900474+00:00",
+      "lastSeen": "2026-11-30T10:00:58.900474+00:00",
+      "missCount": 0,
+      "needsReview": false,
+      "sourceId": "yda_official",
+      "sourceCategories": [
+        "youth_program",
+        "competition",
+        "lecture",
+        "international"
+      ],
+      "sourceTrust": "official",
+      "sourcePriority": 3,
+      "sourceProfileMatch": {
+        "country": "TW",
+        "cities": [],
+        "schoolNames": []
+      },
+      "country": "TW",
+      "category": "youth_program"
+    },
+    {
       "id": "auto-tgpi-overseas1830",
       "title": "青年百億海外圓夢基金計畫｜海外翱翔組18–30歲",
       "date": "2026-11-30",
@@ -427,7 +494,7 @@
       "autofetch": {
         "engine": "V96.6.11.1.1",
         "sourceId": "pathfinder_official",
-        "fetchedAt": "2026-11-29T11:03:32.927694+00:00"
+        "fetchedAt": "2026-11-30T10:00:25.887772+00:00"
       },
       "fitScore": 98,
       "fitTier": "高適配",
@@ -450,7 +517,7 @@
       "eligibilityReason": "",
       "semanticDuplicateOf": "",
       "firstSeen": "2026-10-30T07:19:18.709032+00:00",
-      "lastSeen": "2026-11-29T11:04:04.395642+00:00",
+      "lastSeen": "2026-11-30T10:00:58.900474+00:00",
       "missCount": 0,
       "needsReview": false,
       "sourceId": "pathfinder_official",
@@ -493,7 +560,7 @@
       "autofetch": {
         "engine": "V96.6.11.1.1",
         "sourceId": "mofa_working_holiday",
-        "fetchedAt": "2026-11-29T11:03:34.129057+00:00"
+        "fetchedAt": "2026-11-30T10:00:26.436898+00:00"
       },
       "fitScore": 94,
       "fitTier": "高適配",
@@ -515,7 +582,7 @@
       "eligibilityReason": "",
       "semanticDuplicateOf": "",
       "firstSeen": "2026-09-09T12:50:00.937440+00:00",
-      "lastSeen": "2026-11-29T11:04:04.395642+00:00",
+      "lastSeen": "2026-11-30T10:00:58.900474+00:00",
       "missCount": 0,
       "needsReview": false,
       "sourceId": "mofa_working_holiday",
