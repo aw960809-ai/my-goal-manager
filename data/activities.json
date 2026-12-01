@@ -1,12 +1,12 @@
 {
   "meta": {
-    "updatedAt": "2026-12-01T17:32:56.765310+00:00",
+    "updatedAt": "2026-12-01T20:00:04.485439+00:00",
     "sources": 8,
     "events": 11,
     "ok": 3,
     "failed": 1,
     "errors": [
-      "tevent.thu.edu.tw: curl: (28) Connection timed out after 14002 milliseconds\ncurl: (28) Connection timed out after 14002 milliseconds"
+      "tevent.thu.edu.tw: curl: (28) Connection timed out after 14001 milliseconds\ncurl: (28) Connection timed out after 14002 milliseconds"
     ],
     "generator": "V96.6.11.1.1 Multi-Source AutoFetch + Activity Radar",
     "sourcePolicy": "政府資訊為主；東海官方活動為活動核心；獎學金獨立資料集合與獨立判斷",
@@ -36,7 +36,7 @@
         "sourceId": "thu_official",
         "name": "東海大學活動報名系統",
         "url": "https://tevent.thu.edu.tw/tEvent_front/index.php",
-        "error": "tevent.thu.edu.tw: curl: (28) Connection timed out after 14002 milliseconds\ncurl: (28) Connection timed out after 14002 milliseconds"
+        "error": "tevent.thu.edu.tw: curl: (28) Connection timed out after 14001 milliseconds\ncurl: (28) Connection timed out after 14002 milliseconds"
       }
     ],
     "legalAcademicSourcesConfigured": 0,
@@ -425,7 +425,7 @@
         "engine": "V96.6.11.1.1",
         "sourceId": "yda_official",
         "eid": "123",
-        "fetchedAt": "2026-12-01T17:31:53.963770+00:00"
+        "fetchedAt": "2026-12-01T19:59:17.956792+00:00"
       },
       "fitScore": 52,
       "fitTier": "中適配",
@@ -449,7 +449,7 @@
       "eligibilityReason": "",
       "semanticDuplicateOf": "",
       "firstSeen": "2026-11-30T10:00:58.900474+00:00",
-      "lastSeen": "2026-12-01T17:32:56.764633+00:00",
+      "lastSeen": "2026-12-01T20:00:04.484791+00:00",
       "missCount": 0,
       "needsReview": false,
       "sourceId": "yda_official",
@@ -494,7 +494,7 @@
       "autofetch": {
         "engine": "V96.6.11.1.1",
         "sourceId": "pathfinder_official",
-        "fetchedAt": "2026-12-01T17:32:09.863196+00:00"
+        "fetchedAt": "2026-12-01T19:59:28.925491+00:00"
       },
       "fitScore": 98,
       "fitTier": "高適配",
@@ -517,7 +517,7 @@
       "eligibilityReason": "",
       "semanticDuplicateOf": "",
       "firstSeen": "2026-10-30T07:19:18.709032+00:00",
-      "lastSeen": "2026-12-01T17:32:56.764633+00:00",
+      "lastSeen": "2026-12-01T20:00:04.484791+00:00",
       "missCount": 0,
       "needsReview": false,
       "sourceId": "pathfinder_official",
@@ -560,7 +560,7 @@
       "autofetch": {
         "engine": "V96.6.11.1.1",
         "sourceId": "mofa_working_holiday",
-        "fetchedAt": "2026-12-01T17:32:11.933863+00:00"
+        "fetchedAt": "2026-12-01T19:59:30.675090+00:00"
       },
       "fitScore": 94,
       "fitTier": "高適配",
@@ -582,7 +582,7 @@
       "eligibilityReason": "",
       "semanticDuplicateOf": "",
       "firstSeen": "2026-09-09T12:50:00.937440+00:00",
-      "lastSeen": "2026-12-01T17:32:56.764633+00:00",
+      "lastSeen": "2026-12-01T20:00:04.484791+00:00",
       "missCount": 0,
       "needsReview": false,
       "sourceId": "mofa_working_holiday",
