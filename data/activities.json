@@ -1,52 +1,42 @@
 {
   "meta": {
-    "updatedAt": "2026-12-10T17:23:12.865961+00:00",
-    "sources": 7,
-    "events": 12,
+    "updatedAt": "2026-12-11T16:34:15.228777+00:00",
+    "sources": 8,
+    "events": 11,
     "ok": 3,
-    "failed": 5,
+    "failed": 1,
     "errors": [
-      "tevent.thu.edu.tw: curl: (28) Connection timed out after 14001 milliseconds\ncurl: (28) Connection timed out after 14002 milliseconds",
-      "cloud.culture.tw: curl: (22) The requested URL returned error: 404",
-      "cloud.culture.tw: curl: (22) The requested URL returned error: 404",
-      "cloud.culture.tw: curl: (22) The requested URL returned error: 404",
-      "cloud.culture.tw: curl: (22) The requested URL returned error: 404"
+      "tevent.thu.edu.tw: curl: (28) Connection timed out after 14002 milliseconds\ncurl: (28) Connection timed out after 14002 milliseconds"
     ],
     "generator": "V96.6.11.1.1 Multi-Source AutoFetch + Activity Radar",
     "sourcePolicy": "政府資訊為主；東海官方活動為活動核心；獎學金獨立資料集合與獨立判斷",
     "scholarships": 7,
     "totalSources": 9,
-    "healthySources": 7,
-    "failedSources": 2,
+    "healthySources": 8,
+    "failedSources": 1,
     "rejectedItems": 0,
-    "fetchFailedItems": 5,
-    "skippedPast": 16,
-    "fitFiltered": 11,
+    "fetchFailedItems": 1,
+    "skippedPast": 74,
+    "fitFiltered": 8,
     "semanticDuplicates": 0,
-    "retiredThisRun": 0,
+    "retiredThisRun": 1,
     "revivedThisRun": 0,
-    "archiveCount": 80,
+    "archiveCount": 81,
     "retainedOnFailure": 2,
-    "carriedMissing": 1,
-    "needsReview": 1,
+    "carriedMissing": 0,
+    "needsReview": 0,
     "lifecyclePolicy": "expired-immediate; missing-two-hits-plus-30-days; failed-source-no-miss; source-reappearance-auto-revive",
     "nationwideOfficialConfigured": true,
-    "nationwideOfficialHealthy": false,
+    "nationwideOfficialHealthy": true,
     "nationwideOfficialEvents": 0,
     "nationwideOfficialEligible": 0,
-    "nationwideOfficialDiscovered": 0,
+    "nationwideOfficialDiscovered": 86,
     "sourceFailures": [
       {
         "sourceId": "thu_official",
         "name": "東海大學活動報名系統",
         "url": "https://tevent.thu.edu.tw/tEvent_front/index.php",
-        "error": "tevent.thu.edu.tw: curl: (28) Connection timed out after 14001 milliseconds\ncurl: (28) Connection timed out after 14002 milliseconds"
-      },
-      {
-        "sourceId": "moc_national",
-        "name": "文化部 iCulture 全國講座／競賽／徵件",
-        "url": "https://cloud.culture.tw/frontsite/trans/SearchShowAction.do?method=doFindTypeJ&category=7",
-        "error": "cloud.culture.tw: curl: (22) The requested URL returned error: 404"
+        "error": "tevent.thu.edu.tw: curl: (28) Connection timed out after 14002 milliseconds\ncurl: (28) Connection timed out after 14002 milliseconds"
       }
     ],
     "legalAcademicSourcesConfigured": 0,
@@ -56,12 +46,12 @@
     "preferenceExcludedThisRun": 0,
     "nationalExpansionSources": 2,
     "nationalExpansionHealthy": 2,
-    "nationalExpansionDiscovered": 122,
+    "nationalExpansionDiscovered": 124,
     "nationalExpansionFreshEligible": 0,
     "nationalExpansionActive": 0,
     "nationalExpansionOnsiteFinal": 0,
     "nationalExpansionReviewReasons": {
-      "topic_mismatch": 113,
+      "topic_mismatch": 115,
       "listing_deadline_closed": 4,
       "deadline_not_verified": 5
     },
@@ -105,22 +95,22 @@
         }
       },
       "yda_national_news": {
-        "discovered": 71,
+        "discovered": 73,
         "detailVerified": 4,
         "accepted": 0,
         "reasons": {
-          "topic_mismatch": 67,
+          "topic_mismatch": 69,
           "deadline_not_verified": 4
         },
         "samples": {
           "topic_mismatch": [
             {
-              "title": "【入選團隊名單】115年獎勵青年自組團隊參與志工行動計畫（第28批次）",
-              "url": "https://www.yda.gov.tw/docDetail.aspx?docid=69829&pid=53&uid=60"
+              "title": "「116年青年壯遊體驗學習徵求承辦廠商」採購案",
+              "url": "https://www.yda.gov.tw/docDetail.aspx?docid=69831&pid=53&uid=60"
             },
             {
-              "title": "【青年生涯領航計畫-青年交流活動】聖誕快樂，青打細算！",
-              "url": "https://www.yda.gov.tw/docDetail.aspx?docid=69828&pid=53&uid=60"
+              "title": "115年Young飛全球行動計畫績優團隊徵選審查結果",
+              "url": "https://www.yda.gov.tw/docDetail.aspx?docid=69830&pid=53&uid=60"
             }
           ],
           "deadline_not_verified": [
@@ -149,7 +139,10 @@
       "eligibility_not_verified": 4,
       "deadline_expired": 1
     },
-    "nationwideOfficialReviewReasons": {}
+    "nationwideOfficialReviewReasons": {
+      "topic_mismatch": 84,
+      "date_eligibility_or_link_unverified": 2
+    }
   },
   "events": [
     {
@@ -433,7 +426,7 @@
         "engine": "V96.6.11.1.1",
         "sourceId": "yda_official",
         "eid": "124",
-        "fetchedAt": "2026-12-10T17:22:11.677768+00:00"
+        "fetchedAt": "2026-12-11T16:33:08.395430+00:00"
       },
       "fitScore": 68,
       "fitTier": "中適配",
@@ -456,7 +449,7 @@
       "eligibilityReason": "",
       "semanticDuplicateOf": "",
       "firstSeen": "2026-12-09T12:58:19.059941+00:00",
-      "lastSeen": "2026-12-10T17:23:12.865313+00:00",
+      "lastSeen": "2026-12-11T16:34:15.227441+00:00",
       "missCount": 0,
       "needsReview": false,
       "sourceId": "yda_official",
@@ -499,7 +492,7 @@
         "engine": "V96.6.11.1.1",
         "sourceId": "yda_official",
         "eid": "123",
-        "fetchedAt": "2026-12-10T17:22:15.947604+00:00"
+        "fetchedAt": "2026-12-11T16:33:12.689114+00:00"
       },
       "fitScore": 52,
       "fitTier": "中適配",
@@ -523,7 +516,7 @@
       "eligibilityReason": "",
       "semanticDuplicateOf": "",
       "firstSeen": "2026-11-30T10:00:58.900474+00:00",
-      "lastSeen": "2026-12-10T17:23:12.865313+00:00",
+      "lastSeen": "2026-12-11T16:34:15.227441+00:00",
       "missCount": 0,
       "needsReview": false,
       "sourceId": "yda_official",
@@ -568,7 +561,7 @@
       "autofetch": {
         "engine": "V96.6.11.1.1",
         "sourceId": "mofa_working_holiday",
-        "fetchedAt": "2026-12-10T17:22:30.397090+00:00"
+        "fetchedAt": "2026-12-11T16:33:28.013893+00:00"
       },
       "fitScore": 94,
       "fitTier": "高適配",
@@ -590,7 +583,7 @@
       "eligibilityReason": "",
       "semanticDuplicateOf": "",
       "firstSeen": "2026-09-09T12:50:00.937440+00:00",
-      "lastSeen": "2026-12-10T17:23:12.865313+00:00",
+      "lastSeen": "2026-12-11T16:34:15.227441+00:00",
       "missCount": 0,
       "needsReview": false,
       "sourceId": "mofa_working_holiday",
@@ -608,72 +601,6 @@
       },
       "country": "TW",
       "category": "international"
-    },
-    {
-      "id": "auto-tgpi-overseas1830",
-      "title": "青年百億海外圓夢基金計畫｜海外翱翔組18–30歲",
-      "date": "2026-12-10",
-      "time": "",
-      "scope": "海外／國際",
-      "type": "語言／國際",
-      "kind": "program",
-      "url": "https://twpathfinder.yda.gov.tw/overview1830",
-      "keywords": "青年 海外圓夢 海外翱翔 國際組織 智庫見習 青年議會 國際交流 海外服務 職能培訓",
-      "direct": true,
-      "team": false,
-      "available": true,
-      "source": "教育部青年發展署｜青年百億海外圓夢基金計畫",
-      "statusText": "海外翱翔組官方申請窗口；本輪截止 2026-12-10",
-      "government": true,
-      "deadline": "2026-12-10",
-      "eventEndDate": "",
-      "location": "海外／依各圓夢機會",
-      "organizer": "教育部青年發展署",
-      "audience": "18–30歲青年；實際資格、語言及個別條件依官方簡章",
-      "openEnded": false,
-      "autofetch": {
-        "engine": "V96.6.11.1.1",
-        "sourceId": "pathfinder_official",
-        "fetchedAt": "2026-12-09T15:34:28.031511+00:00"
-      },
-      "fitScore": 98,
-      "fitTier": "高適配",
-      "fitReasons": [
-        "同心圓第4圈：海外／國際+0",
-        "語言／國際／海外+40",
-        "青少年／營隊／教學+34",
-        "直接連結海外／國際經驗目標+18",
-        "有明確截止日+4",
-        "有明確地點+2"
-      ],
-      "goalMatches": [
-        "語言／國際／海外",
-        "青少年／營隊／教學"
-      ],
-      "circleLevel": 4,
-      "circleLabel": "海外／國際",
-      "radarEligible": true,
-      "hardFilterReason": "",
-      "eligibilityReason": "",
-      "semanticDuplicateOf": "",
-      "firstSeen": "2026-10-30T07:19:18.709032+00:00",
-      "lastSeen": "2026-12-09T15:35:03.224444+00:00",
-      "missCount": 2,
-      "needsReview": true,
-      "sourceId": "pathfinder_official",
-      "sourceCategories": [
-        "youth_program",
-        "international"
-      ],
-      "sourceTrust": "official",
-      "sourcePriority": 4,
-      "sourceProfileMatch": {
-        "country": "TW",
-        "cities": [],
-        "schoolNames": []
-      },
-      "country": "TW",
-      "category": "youth_program"
     }
   ]
 }
