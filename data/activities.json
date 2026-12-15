@@ -1,13 +1,12 @@
 {
   "meta": {
-    "updatedAt": "2026-12-15T20:29:30.285455+00:00",
+    "updatedAt": "2026-12-15T22:15:25.543732+00:00",
     "sources": 8,
     "events": 11,
-    "ok": 2,
-    "failed": 2,
+    "ok": 3,
+    "failed": 1,
     "errors": [
-      "tevent.thu.edu.tw: curl: (28) Connection timed out after 14002 milliseconds\ncurl: (28) Connection timed out after 14002 milliseconds",
-      "www.yda.gov.tw: curl: (28) Operation timed out after 25002 milliseconds with 0 bytes received\ncurl: (28) Operation timed out after 25002 milliseconds with 0 bytes received"
+      "tevent.thu.edu.tw: curl: (28) Connection timed out after 14002 milliseconds\ncurl: (28) Connection timed out after 14003 milliseconds"
     ],
     "generator": "V96.6.11.1.1 Multi-Source AutoFetch + Activity Radar",
     "sourcePolicy": "政府資訊為主；東海官方活動為活動核心；獎學金獨立資料集合與獨立判斷",
@@ -16,7 +15,7 @@
     "healthySources": 8,
     "failedSources": 1,
     "rejectedItems": 0,
-    "fetchFailedItems": 2,
+    "fetchFailedItems": 1,
     "skippedPast": 71,
     "fitFiltered": 5,
     "semanticDuplicates": 0,
@@ -24,7 +23,7 @@
     "revivedThisRun": 0,
     "archiveCount": 81,
     "retainedOnFailure": 2,
-    "carriedMissing": 1,
+    "carriedMissing": 0,
     "needsReview": 0,
     "lifecyclePolicy": "expired-immediate; missing-two-hits-plus-30-days; failed-source-no-miss; source-reappearance-auto-revive",
     "nationwideOfficialConfigured": true,
@@ -37,7 +36,7 @@
         "sourceId": "thu_official",
         "name": "東海大學活動報名系統",
         "url": "https://tevent.thu.edu.tw/tEvent_front/index.php",
-        "error": "tevent.thu.edu.tw: curl: (28) Connection timed out after 14002 milliseconds\ncurl: (28) Connection timed out after 14002 milliseconds"
+        "error": "tevent.thu.edu.tw: curl: (28) Connection timed out after 14002 milliseconds\ncurl: (28) Connection timed out after 14003 milliseconds"
       }
     ],
     "legalAcademicSourcesConfigured": 0,
@@ -404,6 +403,72 @@
       "category": "legal_academic"
     },
     {
+      "id": "auto-yda-124",
+      "title": "【青年生涯領航計畫｜青年交流活動 Vol.2】",
+      "date": "2026-12-23",
+      "time": "",
+      "scope": "線上／海外",
+      "type": "教育／青少年",
+      "kind": "event",
+      "url": "https://www.yda.gov.tw/eventDoc.aspx?uid=101&pid=56&eid=124",
+      "keywords": "【青年生涯領航計畫｜青年交流活動 Vol.2】 青年 教育部 青年發展署 語言／國際 線上／海外",
+      "direct": true,
+      "team": false,
+      "available": true,
+      "source": "教育部青年發展署",
+      "statusText": "教育部青年發展署官方活動；活動日 2026-12-23",
+      "government": true,
+      "deadline": "",
+      "eventEndDate": "",
+      "location": "臺北市政府青年局 1 樓戶外廣場（臺北市中正區仁愛路一段 17 號 1 樓）",
+      "autofetch": {
+        "engine": "V96.6.11.1.1",
+        "sourceId": "yda_official",
+        "eid": "124",
+        "fetchedAt": "2026-12-15T22:14:16.705551+00:00"
+      },
+      "fitScore": 68,
+      "fitTier": "中適配",
+      "fitReasons": [
+        "同心圓第3圈：全國+2",
+        "語言／國際／海外+10",
+        "青少年／營隊／教學+34",
+        "職涯／實習+20",
+        "有明確地點+2"
+      ],
+      "goalMatches": [
+        "語言／國際／海外",
+        "青少年／營隊／教學",
+        "職涯／實習"
+      ],
+      "circleLevel": 3,
+      "circleLabel": "全國",
+      "radarEligible": true,
+      "hardFilterReason": "",
+      "eligibilityReason": "",
+      "semanticDuplicateOf": "",
+      "firstSeen": "2026-12-09T12:58:19.059941+00:00",
+      "lastSeen": "2026-12-15T22:15:25.542993+00:00",
+      "missCount": 0,
+      "needsReview": false,
+      "sourceId": "yda_official",
+      "sourceCategories": [
+        "youth_program",
+        "competition",
+        "lecture",
+        "international"
+      ],
+      "sourceTrust": "official",
+      "sourcePriority": 3,
+      "sourceProfileMatch": {
+        "country": "TW",
+        "cities": [],
+        "schoolNames": []
+      },
+      "country": "TW",
+      "category": "youth_program"
+    },
+    {
       "id": "auto-yda-123",
       "title": "116 年青聚點「地方創生人才培育獎勵計畫」徵件線上說明會",
       "date": "2026-12-10",
@@ -426,7 +491,7 @@
         "engine": "V96.6.11.1.1",
         "sourceId": "yda_official",
         "eid": "123",
-        "fetchedAt": "2026-12-15T20:28:25.871398+00:00"
+        "fetchedAt": "2026-12-15T22:14:21.042750+00:00"
       },
       "fitScore": 52,
       "fitTier": "中適配",
@@ -450,7 +515,7 @@
       "eligibilityReason": "",
       "semanticDuplicateOf": "",
       "firstSeen": "2026-11-30T10:00:58.900474+00:00",
-      "lastSeen": "2026-12-15T20:29:30.284880+00:00",
+      "lastSeen": "2026-12-15T22:15:25.542993+00:00",
       "missCount": 0,
       "needsReview": false,
       "sourceId": "yda_official",
@@ -495,7 +560,7 @@
       "autofetch": {
         "engine": "V96.6.11.1.1",
         "sourceId": "mofa_working_holiday",
-        "fetchedAt": "2026-12-15T20:28:45.587396+00:00"
+        "fetchedAt": "2026-12-15T22:14:39.313324+00:00"
       },
       "fitScore": 94,
       "fitTier": "高適配",
@@ -517,7 +582,7 @@
       "eligibilityReason": "",
       "semanticDuplicateOf": "",
       "firstSeen": "2026-09-09T12:50:00.937440+00:00",
-      "lastSeen": "2026-12-15T20:29:30.284880+00:00",
+      "lastSeen": "2026-12-15T22:15:25.542993+00:00",
       "missCount": 0,
       "needsReview": false,
       "sourceId": "mofa_working_holiday",
@@ -535,72 +600,6 @@
       },
       "country": "TW",
       "category": "international"
-    },
-    {
-      "id": "auto-yda-124",
-      "title": "【青年生涯領航計畫｜青年交流活動 Vol.2】",
-      "date": "2026-12-23",
-      "time": "",
-      "scope": "線上／海外",
-      "type": "教育／青少年",
-      "kind": "event",
-      "url": "https://www.yda.gov.tw/eventDoc.aspx?uid=101&pid=56&eid=124",
-      "keywords": "【青年生涯領航計畫｜青年交流活動 Vol.2】 青年 教育部 青年發展署 語言／國際 線上／海外",
-      "direct": true,
-      "team": false,
-      "available": true,
-      "source": "教育部青年發展署",
-      "statusText": "教育部青年發展署官方活動；活動日 2026-12-23",
-      "government": true,
-      "deadline": "",
-      "eventEndDate": "",
-      "location": "臺北市政府青年局 1 樓戶外廣場（臺北市中正區仁愛路一段 17 號 1 樓）",
-      "autofetch": {
-        "engine": "V96.6.11.1.1",
-        "sourceId": "yda_official",
-        "eid": "124",
-        "fetchedAt": "2026-12-14T18:03:39.964159+00:00"
-      },
-      "fitScore": 68,
-      "fitTier": "中適配",
-      "fitReasons": [
-        "同心圓第3圈：全國+2",
-        "語言／國際／海外+10",
-        "青少年／營隊／教學+34",
-        "職涯／實習+20",
-        "有明確地點+2"
-      ],
-      "goalMatches": [
-        "語言／國際／海外",
-        "青少年／營隊／教學",
-        "職涯／實習"
-      ],
-      "circleLevel": 3,
-      "circleLabel": "全國",
-      "radarEligible": true,
-      "hardFilterReason": "",
-      "eligibilityReason": "",
-      "semanticDuplicateOf": "",
-      "firstSeen": "2026-12-09T12:58:19.059941+00:00",
-      "lastSeen": "2026-12-14T18:04:38.353836+00:00",
-      "missCount": 1,
-      "needsReview": false,
-      "sourceId": "yda_official",
-      "sourceCategories": [
-        "youth_program",
-        "competition",
-        "lecture",
-        "international"
-      ],
-      "sourceTrust": "official",
-      "sourcePriority": 3,
-      "sourceProfileMatch": {
-        "country": "TW",
-        "cities": [],
-        "schoolNames": []
-      },
-      "country": "TW",
-      "category": "youth_program"
     }
   ]
 }
