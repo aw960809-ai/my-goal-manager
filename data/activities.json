@@ -1,12 +1,13 @@
 {
   "meta": {
-    "updatedAt": "2026-12-14T18:04:38.354561+00:00",
+    "updatedAt": "2026-12-15T20:29:30.285455+00:00",
     "sources": 8,
     "events": 11,
-    "ok": 3,
-    "failed": 1,
+    "ok": 2,
+    "failed": 2,
     "errors": [
-      "tevent.thu.edu.tw: curl: (28) Connection timed out after 14001 milliseconds\ncurl: (28) Connection timed out after 14002 milliseconds"
+      "tevent.thu.edu.tw: curl: (28) Connection timed out after 14002 milliseconds\ncurl: (28) Connection timed out after 14002 milliseconds",
+      "www.yda.gov.tw: curl: (28) Operation timed out after 25002 milliseconds with 0 bytes received\ncurl: (28) Operation timed out after 25002 milliseconds with 0 bytes received"
     ],
     "generator": "V96.6.11.1.1 Multi-Source AutoFetch + Activity Radar",
     "sourcePolicy": "政府資訊為主；東海官方活動為活動核心；獎學金獨立資料集合與獨立判斷",
@@ -15,15 +16,15 @@
     "healthySources": 8,
     "failedSources": 1,
     "rejectedItems": 0,
-    "fetchFailedItems": 1,
-    "skippedPast": 73,
-    "fitFiltered": 6,
+    "fetchFailedItems": 2,
+    "skippedPast": 71,
+    "fitFiltered": 5,
     "semanticDuplicates": 0,
     "retiredThisRun": 0,
     "revivedThisRun": 0,
     "archiveCount": 81,
     "retainedOnFailure": 2,
-    "carriedMissing": 0,
+    "carriedMissing": 1,
     "needsReview": 0,
     "lifecyclePolicy": "expired-immediate; missing-two-hits-plus-30-days; failed-source-no-miss; source-reappearance-auto-revive",
     "nationwideOfficialConfigured": true,
@@ -36,7 +37,7 @@
         "sourceId": "thu_official",
         "name": "東海大學活動報名系統",
         "url": "https://tevent.thu.edu.tw/tEvent_front/index.php",
-        "error": "tevent.thu.edu.tw: curl: (28) Connection timed out after 14001 milliseconds\ncurl: (28) Connection timed out after 14002 milliseconds"
+        "error": "tevent.thu.edu.tw: curl: (28) Connection timed out after 14002 milliseconds\ncurl: (28) Connection timed out after 14002 milliseconds"
       }
     ],
     "legalAcademicSourcesConfigured": 0,
@@ -46,12 +47,12 @@
     "preferenceExcludedThisRun": 0,
     "nationalExpansionSources": 2,
     "nationalExpansionHealthy": 2,
-    "nationalExpansionDiscovered": 123,
+    "nationalExpansionDiscovered": 122,
     "nationalExpansionFreshEligible": 0,
     "nationalExpansionActive": 0,
     "nationalExpansionOnsiteFinal": 0,
     "nationalExpansionReviewReasons": {
-      "topic_mismatch": 114,
+      "topic_mismatch": 113,
       "listing_deadline_closed": 4,
       "deadline_not_verified": 5
     },
@@ -95,11 +96,11 @@
         }
       },
       "yda_national_news": {
-        "discovered": 72,
+        "discovered": 71,
         "detailVerified": 4,
         "accepted": 0,
         "reasons": {
-          "topic_mismatch": 68,
+          "topic_mismatch": 67,
           "deadline_not_verified": 4
         },
         "samples": {
@@ -403,6 +404,139 @@
       "category": "legal_academic"
     },
     {
+      "id": "auto-yda-123",
+      "title": "116 年青聚點「地方創生人才培育獎勵計畫」徵件線上說明會",
+      "date": "2026-12-10",
+      "time": "14:00–15:30",
+      "scope": "線上／海外",
+      "type": "職涯／實習",
+      "kind": "event",
+      "url": "https://www.yda.gov.tw/eventDoc.aspx?uid=101&pid=56&eid=123",
+      "keywords": "116 年青聚點「地方創生人才培育獎勵計畫」徵件線上說明會 青年 教育部 青年發展署 職涯／實習 線上／海外",
+      "direct": true,
+      "team": false,
+      "available": true,
+      "source": "教育部青年發展署",
+      "statusText": "教育部青年發展署官方活動；活動日 2026-12-10–2026-12-15；截止 2026-12-28",
+      "government": true,
+      "deadline": "2026-12-28",
+      "eventEndDate": "2026-12-15",
+      "location": "",
+      "autofetch": {
+        "engine": "V96.6.11.1.1",
+        "sourceId": "yda_official",
+        "eid": "123",
+        "fetchedAt": "2026-12-15T20:28:25.871398+00:00"
+      },
+      "fitScore": 52,
+      "fitTier": "中適配",
+      "fitReasons": [
+        "同心圓第3圈：全國+2",
+        "語言／國際／海外+10",
+        "青少年／營隊／教學+8",
+        "職涯／實習+20",
+        "具體職涯體驗，可轉化為行動+8",
+        "有明確截止日+4"
+      ],
+      "goalMatches": [
+        "語言／國際／海外",
+        "青少年／營隊／教學",
+        "職涯／實習"
+      ],
+      "circleLevel": 3,
+      "circleLabel": "全國",
+      "radarEligible": true,
+      "hardFilterReason": "",
+      "eligibilityReason": "",
+      "semanticDuplicateOf": "",
+      "firstSeen": "2026-11-30T10:00:58.900474+00:00",
+      "lastSeen": "2026-12-15T20:29:30.284880+00:00",
+      "missCount": 0,
+      "needsReview": false,
+      "sourceId": "yda_official",
+      "sourceCategories": [
+        "youth_program",
+        "competition",
+        "lecture",
+        "international"
+      ],
+      "sourceTrust": "official",
+      "sourcePriority": 3,
+      "sourceProfileMatch": {
+        "country": "TW",
+        "cities": [],
+        "schoolNames": []
+      },
+      "country": "TW",
+      "category": "youth_program"
+    },
+    {
+      "id": "auto-mofa-wh-portal",
+      "title": "青年度假打工｜外交部官方計畫入口",
+      "date": "",
+      "time": "",
+      "scope": "海外／國際",
+      "type": "語言／國際",
+      "kind": "program",
+      "url": "https://youthtaiwan.mofa.gov.tw/WorkingHoliday/",
+      "keywords": "青年度假打工 海外工作 國際交流 海外生活 外語 澳洲 日本 加拿大 紐西蘭 英國 德國 韓國",
+      "direct": true,
+      "team": false,
+      "available": true,
+      "source": "中華民國外交部｜臺灣青年FUN眼世界",
+      "statusText": "外交部常設青年度假打工官方入口；各國年齡、名額、簽證與保險條件依官方國別資訊",
+      "government": true,
+      "deadline": "",
+      "eventEndDate": "",
+      "location": "海外／依度假打工協定國",
+      "organizer": "中華民國外交部",
+      "audience": "青年；實際年齡與簽證資格依各協定國規定",
+      "openEnded": true,
+      "autofetch": {
+        "engine": "V96.6.11.1.1",
+        "sourceId": "mofa_working_holiday",
+        "fetchedAt": "2026-12-15T20:28:45.587396+00:00"
+      },
+      "fitScore": 94,
+      "fitTier": "高適配",
+      "fitReasons": [
+        "同心圓第4圈：海外／國際+0",
+        "語言／國際／海外+40",
+        "青少年／營隊／教學+34",
+        "直接連結海外／國際經驗目標+18",
+        "有明確地點+2"
+      ],
+      "goalMatches": [
+        "語言／國際／海外",
+        "青少年／營隊／教學"
+      ],
+      "circleLevel": 4,
+      "circleLabel": "海外／國際",
+      "radarEligible": true,
+      "hardFilterReason": "",
+      "eligibilityReason": "",
+      "semanticDuplicateOf": "",
+      "firstSeen": "2026-09-09T12:50:00.937440+00:00",
+      "lastSeen": "2026-12-15T20:29:30.284880+00:00",
+      "missCount": 0,
+      "needsReview": false,
+      "sourceId": "mofa_working_holiday",
+      "sourceCategories": [
+        "international",
+        "career_internship",
+        "youth_program"
+      ],
+      "sourceTrust": "official",
+      "sourcePriority": 4,
+      "sourceProfileMatch": {
+        "country": "TW",
+        "cities": [],
+        "schoolNames": []
+      },
+      "country": "TW",
+      "category": "international"
+    },
+    {
       "id": "auto-yda-124",
       "title": "【青年生涯領航計畫｜青年交流活動 Vol.2】",
       "date": "2026-12-23",
@@ -449,7 +583,7 @@
       "semanticDuplicateOf": "",
       "firstSeen": "2026-12-09T12:58:19.059941+00:00",
       "lastSeen": "2026-12-14T18:04:38.353836+00:00",
-      "missCount": 0,
+      "missCount": 1,
       "needsReview": false,
       "sourceId": "yda_official",
       "sourceCategories": [
@@ -467,139 +601,6 @@
       },
       "country": "TW",
       "category": "youth_program"
-    },
-    {
-      "id": "auto-yda-123",
-      "title": "116 年青聚點「地方創生人才培育獎勵計畫」徵件線上說明會",
-      "date": "2026-12-10",
-      "time": "14:00–15:30",
-      "scope": "線上／海外",
-      "type": "職涯／實習",
-      "kind": "event",
-      "url": "https://www.yda.gov.tw/eventDoc.aspx?uid=101&pid=56&eid=123",
-      "keywords": "116 年青聚點「地方創生人才培育獎勵計畫」徵件線上說明會 青年 教育部 青年發展署 職涯／實習 線上／海外",
-      "direct": true,
-      "team": false,
-      "available": true,
-      "source": "教育部青年發展署",
-      "statusText": "教育部青年發展署官方活動；活動日 2026-12-10–2026-12-15；截止 2026-12-28",
-      "government": true,
-      "deadline": "2026-12-28",
-      "eventEndDate": "2026-12-15",
-      "location": "",
-      "autofetch": {
-        "engine": "V96.6.11.1.1",
-        "sourceId": "yda_official",
-        "eid": "123",
-        "fetchedAt": "2026-12-14T18:03:43.751991+00:00"
-      },
-      "fitScore": 52,
-      "fitTier": "中適配",
-      "fitReasons": [
-        "同心圓第3圈：全國+2",
-        "語言／國際／海外+10",
-        "青少年／營隊／教學+8",
-        "職涯／實習+20",
-        "具體職涯體驗，可轉化為行動+8",
-        "有明確截止日+4"
-      ],
-      "goalMatches": [
-        "語言／國際／海外",
-        "青少年／營隊／教學",
-        "職涯／實習"
-      ],
-      "circleLevel": 3,
-      "circleLabel": "全國",
-      "radarEligible": true,
-      "hardFilterReason": "",
-      "eligibilityReason": "",
-      "semanticDuplicateOf": "",
-      "firstSeen": "2026-11-30T10:00:58.900474+00:00",
-      "lastSeen": "2026-12-14T18:04:38.353836+00:00",
-      "missCount": 0,
-      "needsReview": false,
-      "sourceId": "yda_official",
-      "sourceCategories": [
-        "youth_program",
-        "competition",
-        "lecture",
-        "international"
-      ],
-      "sourceTrust": "official",
-      "sourcePriority": 3,
-      "sourceProfileMatch": {
-        "country": "TW",
-        "cities": [],
-        "schoolNames": []
-      },
-      "country": "TW",
-      "category": "youth_program"
-    },
-    {
-      "id": "auto-mofa-wh-portal",
-      "title": "青年度假打工｜外交部官方計畫入口",
-      "date": "",
-      "time": "",
-      "scope": "海外／國際",
-      "type": "語言／國際",
-      "kind": "program",
-      "url": "https://youthtaiwan.mofa.gov.tw/WorkingHoliday/",
-      "keywords": "青年度假打工 海外工作 國際交流 海外生活 外語 澳洲 日本 加拿大 紐西蘭 英國 德國 韓國",
-      "direct": true,
-      "team": false,
-      "available": true,
-      "source": "中華民國外交部｜臺灣青年FUN眼世界",
-      "statusText": "外交部常設青年度假打工官方入口；各國年齡、名額、簽證與保險條件依官方國別資訊",
-      "government": true,
-      "deadline": "",
-      "eventEndDate": "",
-      "location": "海外／依度假打工協定國",
-      "organizer": "中華民國外交部",
-      "audience": "青年；實際年齡與簽證資格依各協定國規定",
-      "openEnded": true,
-      "autofetch": {
-        "engine": "V96.6.11.1.1",
-        "sourceId": "mofa_working_holiday",
-        "fetchedAt": "2026-12-14T18:03:56.734260+00:00"
-      },
-      "fitScore": 94,
-      "fitTier": "高適配",
-      "fitReasons": [
-        "同心圓第4圈：海外／國際+0",
-        "語言／國際／海外+40",
-        "青少年／營隊／教學+34",
-        "直接連結海外／國際經驗目標+18",
-        "有明確地點+2"
-      ],
-      "goalMatches": [
-        "語言／國際／海外",
-        "青少年／營隊／教學"
-      ],
-      "circleLevel": 4,
-      "circleLabel": "海外／國際",
-      "radarEligible": true,
-      "hardFilterReason": "",
-      "eligibilityReason": "",
-      "semanticDuplicateOf": "",
-      "firstSeen": "2026-09-09T12:50:00.937440+00:00",
-      "lastSeen": "2026-12-14T18:04:38.353836+00:00",
-      "missCount": 0,
-      "needsReview": false,
-      "sourceId": "mofa_working_holiday",
-      "sourceCategories": [
-        "international",
-        "career_internship",
-        "youth_program"
-      ],
-      "sourceTrust": "official",
-      "sourcePriority": 4,
-      "sourceProfileMatch": {
-        "country": "TW",
-        "cities": [],
-        "schoolNames": []
-      },
-      "country": "TW",
-      "category": "international"
     }
   ]
 }

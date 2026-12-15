@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "meta": {
     "kind": "scholarship",
-    "updatedAt": "2026-12-14T18:02:35+00:00",
+    "updatedAt": "2026-12-15T20:26:02+00:00",
     "count": 161,
     "retiredThisRun": 58,
     "revivedThisRun": 0,
-    "retiredTotal": 4349,
+    "retiredTotal": 4407,
     "revivedTotal": 2,
     "retainedOnFailure": 64,
     "carriedMissing": 0,
