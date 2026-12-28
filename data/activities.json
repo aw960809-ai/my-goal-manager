@@ -1,28 +1,30 @@
 {
   "meta": {
-    "updatedAt": "2026-12-27T09:31:59.066073+00:00",
-    "sources": 8,
+    "updatedAt": "2026-12-28T10:29:51.873897+00:00",
+    "sources": 6,
     "events": 9,
-    "ok": 2,
-    "failed": 1,
+    "ok": 1,
+    "failed": 3,
     "errors": [
-      "tevent.thu.edu.tw: curl: (28) Connection timed out after 14002 milliseconds\ncurl: (28) Connection timed out after 14002 milliseconds"
+      "tevent.thu.edu.tw: curl: (28) Connection timed out after 14002 milliseconds\ncurl: (28) Connection timed out after 14002 milliseconds",
+      "www.yda.gov.tw: curl: (28) Operation timed out after 25002 milliseconds with 0 bytes received\ncurl: (28) Operation timed out after 25002 milliseconds with 0 bytes received",
+      "www.yda.gov.tw: curl: (28) Operation timed out after 25002 milliseconds with 0 bytes received\ncurl: (28) Operation timed out after 25002 milliseconds with 0 bytes received"
     ],
     "generator": "V96.6.11.1.1 Multi-Source AutoFetch + Activity Radar",
     "sourcePolicy": "政府資訊為主；東海官方活動為活動核心；獎學金獨立資料集合與獨立判斷",
     "scholarships": 7,
     "totalSources": 9,
-    "healthySources": 8,
-    "failedSources": 1,
+    "healthySources": 6,
+    "failedSources": 3,
     "rejectedItems": 0,
-    "fetchFailedItems": 1,
-    "skippedPast": 51,
+    "fetchFailedItems": 3,
+    "skippedPast": 38,
     "fitFiltered": 1,
     "semanticDuplicates": 0,
     "retiredThisRun": 0,
     "revivedThisRun": 0,
     "archiveCount": 83,
-    "retainedOnFailure": 1,
+    "retainedOnFailure": 2,
     "carriedMissing": 0,
     "needsReview": 0,
     "lifecyclePolicy": "expired-immediate; missing-two-hits-plus-30-days; failed-source-no-miss; source-reappearance-auto-revive",
@@ -30,13 +32,25 @@
     "nationwideOfficialHealthy": true,
     "nationwideOfficialEvents": 0,
     "nationwideOfficialEligible": 0,
-    "nationwideOfficialDiscovered": 54,
+    "nationwideOfficialDiscovered": 53,
     "sourceFailures": [
       {
         "sourceId": "thu_official",
         "name": "東海大學活動報名系統",
         "url": "https://tevent.thu.edu.tw/tEvent_front/index.php",
         "error": "tevent.thu.edu.tw: curl: (28) Connection timed out after 14002 milliseconds\ncurl: (28) Connection timed out after 14002 milliseconds"
+      },
+      {
+        "sourceId": "yda_official",
+        "name": "教育部青年發展署",
+        "url": "https://www.yda.gov.tw/EventList.aspx?pid=56&uid=101",
+        "error": "www.yda.gov.tw: curl: (28) Operation timed out after 25002 milliseconds with 0 bytes received\ncurl: (28) Operation timed out after 25002 milliseconds with 0 bytes received"
+      },
+      {
+        "sourceId": "yda_national_news",
+        "name": "教育部青年發展署｜全國徵件及線上機會",
+        "url": "https://www.yda.gov.tw/",
+        "error": "www.yda.gov.tw: curl: (28) Operation timed out after 25002 milliseconds with 0 bytes received\ncurl: (28) Operation timed out after 25002 milliseconds with 0 bytes received"
       }
     ],
     "legalAcademicSourcesConfigured": 0,
@@ -45,15 +59,15 @@
     "semanticPolicyRetired": 0,
     "preferenceExcludedThisRun": 0,
     "nationalExpansionSources": 2,
-    "nationalExpansionHealthy": 2,
-    "nationalExpansionDiscovered": 120,
+    "nationalExpansionHealthy": 1,
+    "nationalExpansionDiscovered": 92,
     "nationalExpansionFreshEligible": 0,
     "nationalExpansionActive": 0,
     "nationalExpansionOnsiteFinal": 0,
     "nationalExpansionReviewReasons": {
-      "topic_mismatch": 110,
+      "topic_mismatch": 85,
       "listing_deadline_closed": 4,
-      "deadline_not_verified": 6
+      "deadline_not_verified": 3
     },
     "nationalExpansionReviewBySource": {
       "youthfirst_national": {
@@ -95,12 +109,12 @@
         }
       },
       "yda_national_news": {
-        "discovered": 71,
-        "detailVerified": 5,
+        "discovered": 43,
+        "detailVerified": 2,
         "accepted": 0,
         "reasons": {
-          "topic_mismatch": 66,
-          "deadline_not_verified": 5
+          "topic_mismatch": 41,
+          "deadline_not_verified": 2
         },
         "samples": {
           "topic_mismatch": [
@@ -109,18 +123,18 @@
               "url": "https://www.yda.gov.tw/docDetail.aspx?docid=69844&pid=53&uid=60"
             },
             {
-              "title": "【入選團隊名單】116年獎勵青年自組團隊參與志工行動計畫（第2批次）",
-              "url": "https://www.yda.gov.tw/docDetail.aspx?docid=69835&pid=53&uid=60"
+              "title": "「116年大專生公部門見習暨經濟自立青年工讀計畫」徵求承辦單位勞務採購招標案",
+              "url": "https://www.yda.gov.tw/docDetail.aspx?docid=69834&pid=53&uid=60"
             }
           ],
           "deadline_not_verified": [
             {
-              "title": "113年青年社區參與行動2.0 Changemaker計畫 團隊成果審查獲獎名單揭曉",
-              "url": "https://www.yda.gov.tw/docDetail.aspx?docid=58725&pid=53&uid=60"
+              "title": "鼓勵青年社會創新 115年Young飛全球行動計畫開放提案申請 總獎金最高新臺幣80萬元",
+              "url": "https://www.yda.gov.tw/docDetail.aspx?docid=59366&pid=53&uid=60"
             },
             {
-              "title": "114年青年社區參與行動2.0 Changemaker計畫 團隊成果審查獲獎名單揭曉",
-              "url": "https://www.yda.gov.tw/docDetail.aspx?docid=59262&pid=53&uid=60"
+              "title": "115年度青年志工行動競賽表揚計畫（第4屆青志獎）徵件延後至115年12月22日（二）下午5時截止收件。",
+              "url": "https://www.yda.gov.tw/docDetail.aspx?docid=69832&pid=53&uid=60"
             }
           ]
         }
@@ -140,7 +154,7 @@
       "deadline_expired": 1
     },
     "nationwideOfficialReviewReasons": {
-      "topic_mismatch": 54
+      "topic_mismatch": 53
     }
   },
   "events": [
@@ -418,7 +432,7 @@
       "autofetch": {
         "engine": "V96.6.11.1.1",
         "sourceId": "mofa_working_holiday",
-        "fetchedAt": "2026-12-27T09:31:19.160873+00:00"
+        "fetchedAt": "2026-12-28T10:27:53.744961+00:00"
       },
       "fitScore": 94,
       "fitTier": "高適配",
@@ -440,7 +454,7 @@
       "eligibilityReason": "",
       "semanticDuplicateOf": "",
       "firstSeen": "2026-09-09T12:50:00.937440+00:00",
-      "lastSeen": "2026-12-27T09:31:59.065238+00:00",
+      "lastSeen": "2026-12-28T10:29:51.873156+00:00",
       "missCount": 0,
       "needsReview": false,
       "sourceId": "mofa_working_holiday",
