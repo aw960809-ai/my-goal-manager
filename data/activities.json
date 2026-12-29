@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-29T08:29:06.605081+00:00",
+    "updatedAt": "2026-12-29T10:06:03.935507+00:00",
     "sources": 8,
     "events": 8,
     "ok": 1,
@@ -19,7 +19,7 @@
     "skippedPast": 49,
     "fitFiltered": 1,
     "semanticDuplicates": 0,
-    "retiredThisRun": 1,
+    "retiredThisRun": 0,
     "revivedThisRun": 0,
     "archiveCount": 84,
     "retainedOnFailure": 1,
@@ -351,7 +351,7 @@
       "autofetch": {
         "engine": "V96.6.11.1.1",
         "sourceId": "mofa_working_holiday",
-        "fetchedAt": "2026-12-29T08:28:28.711292+00:00"
+        "fetchedAt": "2026-12-29T10:05:21.698280+00:00"
       },
       "fitScore": 94,
       "fitTier": "高適配",
@@ -373,7 +373,7 @@
       "eligibilityReason": "",
       "semanticDuplicateOf": "",
       "firstSeen": "2026-09-09T12:50:00.937440+00:00",
-      "lastSeen": "2026-12-29T08:29:06.604348+00:00",
+      "lastSeen": "2026-12-29T10:06:03.934799+00:00",
       "missCount": 0,
       "needsReview": false,
       "sourceId": "mofa_working_holiday",
