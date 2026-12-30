@@ -1,13 +1,13 @@
 {
   "meta": {
-    "updatedAt": "2026-12-29T10:04:12+00:00",
+    "updatedAt": "2026-12-30T08:02:10+00:00",
     "sourceId": "thu_scholarship_official",
     "eligibilityDetail": {
       "detailCandidates": 0,
       "detailQueued": 0,
       "detailFetched": 0,
       "detailReused": 0,
-      "detailVerified": 1,
+      "detailVerified": 0,
       "detailUnverified": 0,
       "detailBudgetExpired": 0,
       "detailWorkers": 6,
@@ -46,7 +46,7 @@
     "categories": 5,
     "healthyCategories": 1,
     "failedCategories": 4,
-    "freshAuto": 1,
+    "freshAuto": 0,
     "activeAuto": 66,
     "replacedPreviousAuto": 2,
     "preservedFailedAuto": 64,
@@ -57,7 +57,7 @@
     "retiredThisRun": 59,
     "revivedThisRun": 0,
     "archiveCount": 161,
-    "carriedMissing": 1,
+    "carriedMissing": 2,
     "needsReview": 1,
     "lifecyclePolicy": "expired-immediate; missing-two-hits-plus-30-days; failed-source-no-miss; source-reappearance-auto-revive"
   },
@@ -413,7 +413,7 @@
       "fetchedAt": "2026-12-29T10:04:12+00:00",
       "firstSeen": "2026-09-10T14:37:26+00:00",
       "lastSeen": "2026-12-29T10:04:12+00:00",
-      "missCount": 0,
+      "missCount": 1,
       "needsReview": false,
       "eligibilityVerified": true,
       "eligibilityEnrichmentVersion": 5,
@@ -448,7 +448,7 @@
       "fetchedAt": "2026-12-27T09:30:10+00:00",
       "firstSeen": "2026-09-10T14:37:26+00:00",
       "lastSeen": "2026-12-27T09:30:10+00:00",
-      "missCount": 3,
+      "missCount": 4,
       "needsReview": true,
       "eligibilityVerified": true,
       "eligibilityEnrichmentVersion": 5
