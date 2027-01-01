@@ -1,42 +1,50 @@
 {
   "meta": {
-    "updatedAt": "2026-12-31T09:57:20.260033+00:00",
-    "sources": 8,
-    "events": 8,
+    "updatedAt": "2027-01-01T08:35:20.394177+00:00",
+    "sources": 7,
+    "events": 7,
     "ok": 1,
-    "failed": 1,
+    "failed": 3,
     "errors": [
-      "tevent.thu.edu.tw: curl: (28) Connection timed out after 14002 milliseconds\ncurl: (28) Connection timed out after 14002 milliseconds"
+      "tevent.thu.edu.tw: curl: (28) Connection timed out after 14001 milliseconds\ncurl: (28) Connection timed out after 14002 milliseconds",
+      "cloud.culture.tw: curl: (56) Recv failure: Connection reset by peer",
+      "cloud.culture.tw: curl: (56) Recv failure: Connection reset by peer"
     ],
     "generator": "V96.6.11.1.1 Multi-Source AutoFetch + Activity Radar",
     "sourcePolicy": "政府資訊為主；東海官方活動為活動核心；獎學金獨立資料集合與獨立判斷",
     "scholarships": 7,
     "totalSources": 9,
-    "healthySources": 8,
-    "failedSources": 1,
+    "healthySources": 7,
+    "failedSources": 2,
     "rejectedItems": 0,
-    "fetchFailedItems": 1,
-    "skippedPast": 29,
+    "fetchFailedItems": 3,
+    "skippedPast": 19,
     "fitFiltered": 1,
     "semanticDuplicates": 0,
-    "retiredThisRun": 0,
+    "retiredThisRun": 1,
     "revivedThisRun": 0,
-    "archiveCount": 84,
-    "retainedOnFailure": 1,
+    "archiveCount": 85,
+    "retainedOnFailure": 0,
     "carriedMissing": 0,
     "needsReview": 0,
     "lifecyclePolicy": "expired-immediate; missing-two-hits-plus-30-days; failed-source-no-miss; source-reappearance-auto-revive",
     "nationwideOfficialConfigured": true,
-    "nationwideOfficialHealthy": true,
+    "nationwideOfficialHealthy": false,
     "nationwideOfficialEvents": 0,
     "nationwideOfficialEligible": 0,
-    "nationwideOfficialDiscovered": 33,
+    "nationwideOfficialDiscovered": 4,
     "sourceFailures": [
       {
         "sourceId": "thu_official",
         "name": "東海大學活動報名系統",
         "url": "https://tevent.thu.edu.tw/tEvent_front/index.php",
-        "error": "tevent.thu.edu.tw: curl: (28) Connection timed out after 14002 milliseconds\ncurl: (28) Connection timed out after 14002 milliseconds"
+        "error": "tevent.thu.edu.tw: curl: (28) Connection timed out after 14001 milliseconds\ncurl: (28) Connection timed out after 14002 milliseconds"
+      },
+      {
+        "sourceId": "moc_national",
+        "name": "文化部 iCulture 全國講座／競賽／徵件",
+        "url": "https://cloud.culture.tw/frontsite/trans/SearchShowAction.do?method=doFindTypeJ&category=7",
+        "error": "cloud.culture.tw: curl: (56) Recv failure: Connection reset by peer"
       }
     ],
     "legalAcademicSourcesConfigured": 0,
@@ -46,22 +54,22 @@
     "preferenceExcludedThisRun": 0,
     "nationalExpansionSources": 2,
     "nationalExpansionHealthy": 2,
-    "nationalExpansionDiscovered": 122,
+    "nationalExpansionDiscovered": 118,
     "nationalExpansionFreshEligible": 0,
     "nationalExpansionActive": 0,
     "nationalExpansionOnsiteFinal": 0,
     "nationalExpansionReviewReasons": {
-      "topic_mismatch": 112,
+      "topic_mismatch": 108,
       "listing_deadline_closed": 4,
       "deadline_not_verified": 6
     },
     "nationalExpansionReviewBySource": {
       "youthfirst_national": {
-        "discovered": 50,
+        "discovered": 48,
         "detailVerified": 1,
         "accepted": 0,
         "reasons": {
-          "topic_mismatch": 45,
+          "topic_mismatch": 43,
           "listing_deadline_closed": 4,
           "deadline_not_verified": 1
         },
@@ -95,11 +103,11 @@
         }
       },
       "yda_national_news": {
-        "discovered": 72,
+        "discovered": 70,
         "detailVerified": 5,
         "accepted": 0,
         "reasons": {
-          "topic_mismatch": 67,
+          "topic_mismatch": 65,
           "deadline_not_verified": 5
         },
         "samples": {
@@ -139,7 +147,7 @@
       "remote_submission_not_verified": 1
     },
     "nationwideOfficialReviewReasons": {
-      "topic_mismatch": 33
+      "topic_mismatch": 4
     }
   },
   "events": [
@@ -249,83 +257,6 @@
       "sourcePriority": "core"
     },
     {
-      "id": "auto-thu-2026100008",
-      "title": "東海大學青年創業實戰培訓微學分系列學程",
-      "date": "2026-10-20",
-      "time": "",
-      "scope": "東海校內",
-      "type": "職涯／實習",
-      "kind": "event",
-      "url": "https://tevent.thu.edu.tw/tEvent_front/tEvent.php?type=0&page=2&conference_code=2026100008",
-      "keywords": "東海大學青年創業實戰培訓微學分系列學程 東海大學 創新創業中心 學術活動 教職員，費用：0；學生，費用：0；校外人士，費用：0 學術／講座 校內",
-      "direct": true,
-      "team": false,
-      "available": true,
-      "source": "東海大學活動報名系統",
-      "statusText": "東海大學官方活動；承辦 創新創業中心；活動日 2026-10-20；截止 2026-12-31",
-      "government": false,
-      "deadline": "2026-12-31",
-      "eventEndDate": "2026-10-20",
-      "location": "第二校區產學中心-ICE208",
-      "organizer": "創新創業中心",
-      "audience": "教職員，費用：0；學生，費用：0；校外人士，費用：0",
-      "autofetch": {
-        "engine": "V96.6.11.1.1",
-        "sourceId": "thu_official",
-        "conferenceCode": "2026100008",
-        "fetchedAt": "2026-10-21T06:06:11.575302+00:00"
-      },
-      "fitScore": 76,
-      "fitTier": "高適配",
-      "fitReasons": [
-        "同心圓第1圈：東海校內+8",
-        "青少年／營隊／教學+34",
-        "職涯／實習+20",
-        "具體職涯體驗，可轉化為行動+8",
-        "有明確截止日+4",
-        "有明確地點+2"
-      ],
-      "goalMatches": [
-        "青少年／營隊／教學",
-        "職涯／實習"
-      ],
-      "circleLevel": 1,
-      "circleLabel": "東海校內",
-      "radarEligible": true,
-      "hardFilterReason": "",
-      "eligibilityReason": "",
-      "semanticDuplicateOf": "",
-      "firstSeen": "2026-10-08T05:49:56.532833+00:00",
-      "lastSeen": "2026-10-21T06:08:56.973058+00:00",
-      "missCount": 0,
-      "needsReview": false,
-      "sourceId": "thu_official",
-      "sourceCategories": [
-        "legal_academic",
-        "lecture",
-        "career_internship",
-        "competition"
-      ],
-      "sourceTrust": "official",
-      "sourcePriority": 1,
-      "sourceProfileMatch": {
-        "country": "TW",
-        "cities": [
-          "臺中市",
-          "台中市",
-          "Taichung"
-        ],
-        "schoolNames": [
-          "東海大學",
-          "Tunghai University"
-        ]
-      },
-      "country": "TW",
-      "city": "臺中市",
-      "schoolName": "東海大學",
-      "category": "legal_academic"
-    },
-    {
       "id": "auto-mofa-wh-portal",
       "title": "青年度假打工｜外交部官方計畫入口",
       "date": "",
@@ -350,7 +281,7 @@
       "autofetch": {
         "engine": "V96.6.11.1.1",
         "sourceId": "mofa_working_holiday",
-        "fetchedAt": "2026-12-31T09:56:33.591616+00:00"
+        "fetchedAt": "2027-01-01T08:33:50.610791+00:00"
       },
       "fitScore": 94,
       "fitTier": "高適配",
@@ -372,7 +303,7 @@
       "eligibilityReason": "",
       "semanticDuplicateOf": "",
       "firstSeen": "2026-09-09T12:50:00.937440+00:00",
-      "lastSeen": "2026-12-31T09:57:20.259405+00:00",
+      "lastSeen": "2027-01-01T08:35:20.393467+00:00",
       "missCount": 0,
       "needsReview": false,
       "sourceId": "mofa_working_holiday",
